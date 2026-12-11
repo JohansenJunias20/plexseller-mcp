@@ -11,7 +11,7 @@ Di aplikasi Plex Seller: **Setting > tab Account > kartu "Hubungkan AI (MCP)" > 
 
 ### Claude Code: plugin (paling singkat)
 ```
-/plugin marketplace add <pemilik>/plexseller-mcp
+/plugin marketplace add JohansenJunias20/plexseller-mcp
 /plugin install plexseller@plexseller
 ```
 Lalu isi key lewat variabel lingkungan sebelum menjalankan Claude Code:
