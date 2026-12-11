@@ -44,6 +44,6 @@ Belum didukung: keduanya mensyaratkan login OAuth, sedangkan Plex Seller MCP mem
 Melaporkan celah keamanan: lihat [SECURITY.md](SECURITY.md).
 
 ## Video tutorial
-https://youtu.be/Qufd-EjxTec
+https://youtu.be/3rLQxtQ7xeg
 
 Lisensi: MIT (hanya untuk isi repo ini).
