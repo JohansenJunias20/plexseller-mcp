@@ -1,0 +1,12 @@
+{
+  "inputs": [
+    { "type": "promptString", "id": "plexseller-key", "description": "API key Plex Seller (plx_mcp_...)", "password": true }
+  ],
+  "servers": {
+    "plexseller": {
+      "type": "http",
+      "url": "https://app.plexseller.com/mcp",
+      "headers": { "Authorization": "Bearer ${input:plexseller-key}" }
+    }
+  }
+}

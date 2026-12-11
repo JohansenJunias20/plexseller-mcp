@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "plexseller": {
+      "type": "http",
+      "url": "https://app.plexseller.com/mcp",
+      "headers": { "Authorization": "Bearer ${PLEXSELLER_MCP_KEY}" }
+    }
+  }
+}

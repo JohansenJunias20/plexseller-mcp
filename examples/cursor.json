@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "plexseller": {
+      "url": "https://app.plexseller.com/mcp",
+      "headers": { "Authorization": "Bearer plx_mcp_xxx" }
+    }
+  }
+}

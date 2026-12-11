@@ -1,0 +1,11 @@
+{
+  "name": "plexseller",
+  "version": "1.0.0",
+  "description": "Server MCP Plex Seller: tanya data toko (pesanan, stok, penjualan) dari Claude Code. Butuh API key dari menu Setting > Account > Hubungkan AI (MCP).",
+  "homepage": "https://plexseller.com/dokumentasi-mcp.html",
+  "license": "MIT",
+  "author": {
+    "name": "Plex Seller",
+    "url": "https://plexseller.com"
+  }
+}

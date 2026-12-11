@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "plexseller": {
+      "command": "npx",
+      "args": ["-y", "mcp-remote", "https://app.plexseller.com/mcp", "--header", "Authorization:${PLEXSELLER_AUTH}"],
+      "env": { "PLEXSELLER_AUTH": "Bearer plx_mcp_xxx" }
+    }
+  }
+}

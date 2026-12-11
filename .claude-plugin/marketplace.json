@@ -1,0 +1,14 @@
+{
+  "name": "plexseller",
+  "owner": {
+    "name": "Plex Seller"
+  },
+  "plugins": [
+    {
+      "name": "plexseller",
+      "source": "./plugins/plexseller",
+      "description": "Hubungkan Claude Code ke data toko Plex Seller lewat MCP (API key milik Anda sendiri)."
+    }
+  ],
+  "description": "Plugin resmi Plex Seller untuk Claude Code"
+}
